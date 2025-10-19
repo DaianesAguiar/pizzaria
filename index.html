@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Casa da Pizza | As melhores pizzas artesanais de Jaboatão</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="main-header">
+    <div class="header-content container">
+      <a href="#" class="logo">Casa da Pizza</a>
+      <nav class="main-nav" id="mainNav">
+        <ul class="nav-list" id="navList">
+          <li><a href="./cardapio.html">Cardápio</a></li>
+          <li><a href="#mais-vendidas">Mais Vendidas</a></li>
+          <li><a href="#sobre">Sobre Nós</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="hero-content">
+        <h1>A FATIA DA SUA FELICIDADE.</h1>
+        <p>Peça já a sua pizza</p>
+        <a href="./cardapio.html" class="btn-cardapio">Ver Cardápio</a>
+      </div>
+    </section>
+
+    <section id="mais-vendidas" class="best-sellers container">
+      <h2>Mais Vendidas</h2>
+      <div class="card-grid">
+        <div class="pizza-card">
+          <img src="./imagens/Pizza Calabresa.jpg" alt="Pizza de Calabresa" class="pizza-image" />
+          <h3>Calabresa</h3>
+          <p class="price">R$ 29,00</p>
+          <a href="#" class="btn-buy">Pedir</a>
+        </div>
+
+        <div class="pizza-card">
+          <img src="./imagens/pizza frango catupiry.jpg" alt="Pizza de Frango com Catupiry" class="pizza-image" />
+          <h3>Frango c/ Catupiry</h3>
+          <p class="price">R$ 35,00</p>
+          <a href="#" class="btn-buy">Pedir</a>
+        </div>
+
+        <div class="pizza-card">
+          <img src="./imagens/pizza margherita.jpg" alt="Pizza de Margherita" class="pizza-image" />
+          <h3>Margherita</h3>
+          <p class="price">R$ 33,00</p>
+          <a href="#" class="btn-buy">Pedir</a>
+        </div>
+
+        <div class="pizza-card">
+          <img src="./imagens/pizza-portuguesa.jpg" alt="Pizza Portuguesa" class="pizza-image" />
+          <h3>Portuguesa</h3>
+          <p class="price">R$ 35,00</p>
+          <a href="#" class="btn-buy">Pedir</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="about-section container">
+      <div class="about-image-container">
+        <img src="./imagens/pizza-deliciosa-num-aconchegante-espaco-de-trabalho-a-noite_1048258-30408.jpg" alt="Interior aconchegante da pizzaria" class="about-image" />
+      </div>
+      <div class="about-text-content">
+        <h2>Sobre a Casa da Pizza</h2>
+        <p>Fundada por amantes da culinária italiana, a Casa da Pizza nasceu com o propósito de oferecer uma experiência autêntica e saborosa. Acreditamos que a pizza não é apenas uma refeição, mas o ingrediente secreto para reunir pessoas, contar histórias e criar memórias inesquecíveis.</p>
+        <p>Abrimos nossas portas com um espaço pensado para o seu conforto, onde o calor do forno se une ao calor humano de nossa equipe.</p>
+        <p>Venha nos visitar e descubra porque cada fatia da Casa da Pizza é feita com paixão, tradição e um toque de amor italiano.</p>
+      </div>
+    </section>
+
+    <section id="contato" class="contact-section">
+      <div class="container">
+        <h2>Entre em Contato</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <h3>Visite-nos ou Ligue!</h3>
+            <p>Estamos abertos das terças aos domingos para levar a melhor pizza até você.</p>
+            <div class="info-item">
+              <p>Endereço: Rua dos Milagres, 123 - Curado, Jaboatão dos Guararapes</p>
+              <p>Telefone: (81) 99999-9999</p>
+              <p>Email: acasadapizza@gmail.com</p>
+              <p>Horário: 18:00 às 23:00 (Terça a Domingo)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="container">
+      <p>&copy; 2025 Casa da Pizza. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('mainNav');
+
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('active');
+      toggle.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

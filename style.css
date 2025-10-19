@@ -1,0 +1,311 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap');
+
+:root {
+    --color-primary: #ff8c00; /* Laranja mais suave */
+    --color-dark: #000;
+    --color-light: #fff;
+    --color-text: #444;
+    --font-main: 'Open Sans', sans-serif;
+}
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--color-text);
+    background: var(--color-light);
+    line-height: 1.6;
+}
+
+/* Containers */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- Header --- */
+.main-header {
+    background: var(--color-dark);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--color-light);
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* --- Navegação --- */
+.main-nav {
+    transition: max-height 0.4s ease, opacity 0.3s ease;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-list a {
+    color: var(--color-light);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 6px 10px;
+    transition: all 0.3s ease;
+}
+
+.nav-list a:hover,
+.nav-list a.active {
+    color: var(--color-primary);
+    border-bottom: 2px solid var(--color-primary);
+}
+
+/* Botão hamburguer */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.menu-toggle .bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    background: var(--color-light);
+    transition: all 0.3s ease-in-out;
+}
+
+/* Animação ícone aberto */
+.menu-toggle.is-open .bar:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+.menu-toggle.is-open .bar:nth-child(2) {
+    opacity: 0;
+}
+.menu-toggle.is-open .bar:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+/* --- Hero --- */
+.hero-section {
+    background: url('./imagens/Pizza-marguerita-caseira.webp') center/cover no-repeat;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #d9481a;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.btn-cardapio {
+    display: inline-block;
+    background: #d9481a;
+    color: var(--color-light);
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.btn-cardapio:hover {
+    background: var(--color-primary);
+}
+
+/* --- Mais Vendidas --- */
+.best-sellers {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.best-sellers h2 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: var(--color-dark);
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.pizza-card {
+    background: var(--color-light);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+    display: flex;
+    flex-direction: column;
+    width: 100;
+    height: 100%;
+}
+
+.pizza-card .btn-buy {
+    margin-top: auto;
+}
+
+.pizza-image { 
+    width: 100%; 
+    height: 200px; 
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.pizza-card h3 {
+    font-size: 1.2rem;
+    color: var(--color-dark);
+}
+
+.pizza-card .price {
+    color: var(--color-primary);
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin: 10px 0;
+}
+
+.btn-buy {
+    background: var(--color-primary);
+    color: white;
+    padding: 8px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-buy:hover {
+    background: #d9481a;
+}
+
+/* --- Sobre --- */
+.about-section {
+    padding: 60px 0;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.about-image-container {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.about-text-content h2 {
+    font-size: 2rem;
+    color: var(--color-dark);
+    margin-bottom: 20px;
+}
+
+.about-text-content p {
+    margin-bottom: 15px;
+}
+
+.btn-read-more {
+    color: var(--color-primary);
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 2px solid var(--color-primary);
+}
+
+/* --- Contato --- */
+.contact-section {
+    padding: 60px 0;
+    background: #f9f9f9;
+}
+
+.contact-section h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: var(--color-dark);
+}
+
+/* --- Rodapé --- */
+.main-footer {
+    background: var(--color-dark);
+    color: var(--color-light);
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+}
+
+/* --- Acessibilidade --- */
+a:focus,
+button:focus {
+    outline: 2px dashed var(--color-primary);
+    outline-offset: 4px;
+}
+
+/* --- Responsividade --- */
+@media (max-width: 768px) {
+    .nav-list {
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+    }
+
+    .main-nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: var(--color-dark);
+        flex-direction: column;
+        opacity: 0;
+    }
+
+    .main-nav.active {
+        display: flex;
+        opacity: 1;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .about-section {
+        grid-template-columns: 1fr;
+    }
+}

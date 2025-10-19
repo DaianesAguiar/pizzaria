@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cardápio | Casa da Pizza</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="main-header">
+    <div class="container header-content">
+      <a href="index.html" class="logo">Casa da Pizza</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="main-nav">
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="#salgadas" class="active">Salgadas</a></li>
+          <li><a href="#doces">Doces</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Seção de Pizzas Salgadas -->
+  <section id="salgadas" class="best-sellers">
+    <div class="container">
+      <h2> Pizzas Salgadas</h2>
+      <div class="card-grid">
+        <div class="pizza-card">
+          <img src="./imagens/Pizza Calabresa.jpg" alt="Pizza Calabresa">
+          <h3>Calabresa</h3>
+          <p>Molho artesanal, calabresa fatiada, cebola roxa e mussarela.</p>
+          <span class="price">R$ 29,00</span>
+          <a href="#" class="btn-buy">Pedir agora</a>
+        </div>
+
+        <div class="pizza-card">
+          <img src="./imagens/pizza-camarão.jpg" alt="Pizza camarão">
+          <h3>camarão</h3>
+          <p>Molho artesanal, camarão, orégano e mussarela.</p>
+          <span class="price">R$ 39,00</span>
+          <a href="#" class="btn-buy">Pedir agora</a>
+        </div>
+
+        <div class="pizza-card">
+          <img src="./imagens/nordestina.jpg" alt="Pizza Nordestina">
+          <h3>Nordestina</h3>
+          <p>Molho artesanal, charque, cebola, orégano e mussarela.</p>
+          <span class="price">R$ 39,00</span>
+          <a href="#" class="btn-buy">Pedir agora</a>
+        </div>
+
+        <div class="pizza-card">
+          <img src="./imagens/mussarela.jpg" alt="Pizza mussarela">
+          <h3>Mussarela</h3>
+          <p>Molho artesanal, mussarela e orégano.</p>
+          <span class="price">R$ 29,00</span>
+          <a href="#" class="btn-buy">Pedir agora</a>
+        </div>
+
+        <div class="pizza-card">
+          <img src="./imagens/mexicana.jpg" alt="Pizza mexicana">
+          <h3>mexicana</h3>
+          <p>Molho artesanal, calabresa fatiada, bacon, pimentão, pimenta do reino e oregano.</p>
+          <span class="price">R$ 39,00</span>
+          <a href="#" class="btn-buy">Pedir agora</a>
+        </div>
+
+        <div class="pizza-card">
+          <img src="./imagens/pizza frango catupiry.jpg" alt="Pizza Frango com Catupiry">
+          <h3>Frango com Catupiry</h3>
+          <p>Frango desfiado, Catupiry original e molho de tomate fresco.</p>
+          <span class="price">R$ 35,00</span>
+          <a href="#" class="btn-buy">Pedir agora</a>
+        </div>
+
+        <div class="pizza-card">
+          <img src="./imagens/pizza margherita.jpg" alt="Pizza Marguerita">
+          <h3>Marguerita</h3>
+          <p>Mussarela, tomate, manjericão fresco e azeite extra virgem.</p>
+          <span class="price">R$ 33,00</span>
+          <a href="#" class="btn-buy">Pedir agora</a>
+        </div>
+
+        <div class="pizza-card">
+          <img src="./imagens/pizza-portuguesa.jpg" alt="Pizza Portuguesa">
+          <h3>Portuguesa</h3>
+          <p>Presunto, ovos, cebola, azeitonas, ervilha e mussarela.</p>
+          <span class="price">R$ 35,00</span>
+          <a href="#" class="btn-buy">Pedir agora</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção de Pizzas Doces -->
+  <section id="doces" class="best-sellers" style="background-color: #fff7f0;">
+    <div class="container">
+      <h2> Pizzas Doces</h2>
+      <div class="card-grid">
+        <div class="pizza-card">
+          <img src="./imagens/pizza-de-brigadeiro.jpg" alt="Pizza de Brigadeiro">
+          <h3>Brigadeiro</h3>
+          <p>Chocolate ao leite derretido e granulados</p>
+          <span class="price">R$ 38,00</span>
+          <a href="#" class="btn-buy">Pedir agora</a>
+        </div>
+
+        <div class="pizza-card">
+          <img src="./imagens/paçoca.jpg" alt="Pizza de paçoca">
+          <h3>Paçoca</h3>
+          <p>Doce de leite e paçoca.</p>
+          <span class="price">R$ 36,00</span>
+          <a href="#" class="btn-buy">Pedir agora</a>
+        </div>
+
+        <div class="pizza-card">
+          <img src="./imagens/nutella com morango.jpg" alt="Pizza de Nutella com morango">
+          <h3>Nutella com morango</h3>
+          <p>Creme de avelã com pedaços de morango.</p>
+          <span class="price">R$ 44,00</span>
+          <a href="#" class="btn-buy">Pedir agora</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="main-footer">
+    <p>© 2025 Casa da Pizza — Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
